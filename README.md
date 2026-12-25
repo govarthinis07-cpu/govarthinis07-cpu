@@ -1,18 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Govarthini%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Aspiring%20Software%20Developer%20%7C%20Java%20and%20Full%20Stack%20Enthusiast&descAlignY=62&descSize=16" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=B.Tech+IT+Student+%40+2028;Java+%7C+Python+%7C+Full+Stack+Dev;Building+Real-World+Projects;Always+Learning%2C+Always+Growing" />
-
-<a href="https://linkedin.com/in/govarthini-s-638213382" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:govarthinis07@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=govarthinis07-cpu&color=blueviolet&style=flat-square" />
-
-</div>
+<
 
 ---
 
@@ -41,10 +27,9 @@ public class Govarthini {
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Web Technologies**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
 **Database**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -60,14 +45,13 @@ public class Govarthini {
 
 <div align="center">
 
-<img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=govarthinis07-cpu&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true" width="49%" />
-<img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=govarthinis07-cpu&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true" width="35%" />
+<img src="https://github-readme-stats.vercel.app/api?username=govarthinis07-cpu&show_icons=true&theme=tokyonight" width="49%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=govarthinis07-cpu&theme=tokyo-night&bg_color=0d1117&hide_border=true" width="90%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=govarthinis07-cpu&layout=compact&theme=tokyonight" width="49%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=govarthinis07-cpu&theme=tokyo-night" width="100%" />
 
 </div>
-
----
 
 ### 💼 Experience
 
@@ -119,6 +103,7 @@ public class Govarthini {
 | Achievement | Details |
 |---|---|
 | 🎓 NPTEL Certification | Programming: The Joy of Computing Using Python |
+| 🎓 NPTEL Certification | Programming: The Joy of Computing Using java |
 | 🏅 Robothon Hackathon | Participation Certificate |
 | 📜 Udemy | Full Stack Web Development Bootcamp |
 | ✅ Internship | Java Programming Internship — Completed |
@@ -136,11 +121,6 @@ Currently Pursuing (3rd Year) · Expected Graduation: 2028
 **HSC** — HCL Government Girls Higher Secondary School, Mecheri — 77%
 
 **SSLC** — Vaitheswara Higher Secondary School, Mettur — 75%
-
-### 📚 Currently Learning
-`Full Stack Development` · `Advanced Java and Data Structures`
-
----
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 

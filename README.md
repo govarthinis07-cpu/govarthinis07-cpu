@@ -1,6 +1,4 @@
-<
-
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=GOVARTHINI%20S&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Aspiring%20Software%20Developer&descSize=20&descAlignY=55&descColor=ffffff&animation=fadeIn" width="100%" /> 
 
 ### 💻 About Me
 
@@ -8,7 +6,7 @@
 public class Govarthini {
     String name = "Govarthini S";
     String degree = "B.Tech - Information Technology (3rd Year, Expected 2028)";
-    String[] stack = {"Java", "Python","HTML", "CSS", "JavaScript", "MySQL"};
+    String[] stack = {"Java", "Python", "HTML", "CSS", "JavaScript", "MySQL"};
     String[] currentlyLearning = {"Full Stack Development", "Advanced Data Structures"};
     String funFact = "I enjoy turning coding problems into working applications!";
 
@@ -23,18 +21,22 @@ public class Govarthini {
 ### 🛠️ Tech Stack
 
 **Languages**
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Web Technologies**
+
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Database**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Tools**
+
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -53,6 +55,8 @@ public class Govarthini {
 
 </div>
 
+---
+
 ### 💼 Experience
 
 <details>
@@ -66,6 +70,7 @@ public class Govarthini {
 - Collaborated with mentors and peers during internship
 
 **Impact:** Improved Java programming knowledge, strengthened problem-solving abilities, and gained practical software development experience.
+
 </details>
 
 <details>
@@ -79,6 +84,7 @@ public class Govarthini {
 - Used GitHub for version control and project collaboration
 
 **Impact:** Enhanced full stack web development skills and gained hands-on experience building complete web applications.
+
 </details>
 
 ---
@@ -92,6 +98,7 @@ public class Govarthini {
 | **[Hotel Reservation System](https://github.com/govarthinis07-cpu/hotel-reservation-system)** | Java, OOP | Room booking, availability checking, and cancellation system with modules for managing hotel operations |
 | **[Student Grade Tracker](https://github.com/govarthinis07-cpu/StudentGradeTracker)** | Java | Application to record, calculate, and monitor academic grades with reporting features |
 | **[To-Do List App](https://github.com/govarthinis07-cpu/Todo-list-app)** | Python, OOP | Command-line task manager with modules for adding, updating, deleting, and searching tasks, with persistent JSON storage |
+
 </div>
 
 ---
@@ -103,7 +110,7 @@ public class Govarthini {
 | Achievement | Details |
 |---|---|
 | 🎓 NPTEL Certification | Programming: The Joy of Computing Using Python |
-| 🎓 NPTEL Certification | Programming: The Joy of Computing Using java |
+| 🎓 NPTEL Certification | Programming: The Joy of Computing Using Java |
 | 🏅 Robothon Hackathon | Participation Certificate |
 | 📜 Udemy | Full Stack Web Development Bootcamp |
 | ✅ Internship | Java Programming Internship — Completed |
@@ -116,12 +123,11 @@ public class Govarthini {
 ### 🎓 Education
 
 **Bachelor of Technology – Information Technology**
+
 Currently Pursuing (3rd Year) · Expected Graduation: 2028
 
 **HSC** — HCL Government Girls Higher Secondary School, Mecheri — 77%
 
 **SSLC** — Vaitheswara Higher Secondary School, Mettur — 75%
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer" width="100%" />
